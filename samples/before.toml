@@ -1,0 +1,7 @@
+[service]
+name = "demo-service"
+port = 8080
+feature_flag = false
+
+[logging]
+format = "plain"

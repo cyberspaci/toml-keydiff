@@ -1,0 +1,7 @@
+[service]
+name = "demo-service"
+port = 8081
+feature_flag = true
+
+[observability]
+mode = "local"
